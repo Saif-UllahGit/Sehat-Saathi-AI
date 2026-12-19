@@ -1,0 +1,9 @@
+streamlit>=1.36
+google-genai>=1.0.0
+python-dotenv>=1.0
+pypdf>=5.0
+pillow>=10.0
+pandas>=2.0
+apscheduler>=3.10,<4
+gTTS>=2.5
+PyMuPDF>=1.24
