@@ -16,7 +16,21 @@ import pandas as pd
 from dotenv import load_dotenv
 
 from database.db import initialize_database, get_connection
+# Load custom CSS
+def load_css():
+    try:
+        with open("styles.css", "r", encoding="utf-8") as file:
+            css = file.read()
 
+        st.markdown(
+            f"<style>{css}</style>",
+            unsafe_allow_html=True
+        )
+
+    except FileNotFoundError:
+        st.warning("styles.css file not found!")
+
+load_css()
 
 # =========================================================
 # INITIALIZATION
