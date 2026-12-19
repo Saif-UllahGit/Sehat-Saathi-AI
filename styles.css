@@ -1,0 +1,189 @@
+
+/* ==========================================
+   SEHAT SAATHI AI - PROFESSIONAL UI THEME
+   ========================================== */
+
+:root {
+    --primary: #087f75;
+    --primary-dark: #06665f;
+    --secondary: #e6f4f1;
+    --background: #f5f8fb;
+    --surface: #ffffff;
+    --text: #183b3a;
+    --muted: #64748b;
+    --border: #e2ebed;
+    --success: #16a36a;
+}
+
+/* Main application */
+.stApp {
+    background: var(--background);
+    color: var(--text);
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* Main content */
+.block-container {
+    max-width: 1400px;
+    padding: 2rem 2rem 3rem;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #073b3a 0%,
+        #0b5550 100%
+    );
+    border-right: 1px solid rgba(255,255,255,0.1);
+}
+
+section[data-testid="stSidebar"] * {
+    color: #ffffff;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: var(--text) !important;
+    font-weight: 750 !important;
+    letter-spacing: -0.5px;
+}
+
+/* Paragraphs */
+p {
+    color: #475569;
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background: var(--surface);
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: var(--muted) !important;
+    font-weight: 600;
+}
+
+div[data-testid="stMetricValue"] {
+    color: var(--primary) !important;
+    font-weight: 800;
+}
+
+/* Buttons */
+.stButton > button,
+.stDownloadButton > button {
+    background: var(--primary);
+    color: white;
+    border: 1px solid var(--primary);
+    border-radius: 10px;
+    padding: 0.55rem 1.2rem;
+    font-weight: 650;
+    transition: 0.2s ease;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: white;
+    transform: translateY(-1px);
+}
+
+/* Input fields */
+.stTextInput input,
+.stTextArea textarea,
+.stNumberInput input,
+.stDateInput input {
+    border-radius: 10px !important;
+    border: 1px solid var(--border) !important;
+}
+
+/* Forms */
+div[data-testid="stForm"] {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.stTabs [data-baseweb="tab"] {
+    background: #eaf2f3;
+    border-radius: 10px 10px 0 0;
+    padding: 10px 16px;
+    font-weight: 650;
+}
+
+.stTabs [aria-selected="true"] {
+    background: var(--primary) !important;
+    color: white !important;
+}
+
+/* Expanders */
+div[data-testid="stExpander"] {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+/* Data tables */
+div[data-testid="stDataFrame"],
+div[data-testid="stTable"] {
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+}
+
+/* Alerts */
+div[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+/* Progress bars */
+div[data-testid="stProgress"] > div > div {
+    background: var(--primary);
+}
+
+/* File uploader */
+div[data-testid="stFileUploader"] {
+    background: white;
+    border: 1px dashed #9ccbc4;
+    border-radius: 14px;
+    padding: 12px;
+}
+
+/* Links */
+a {
+    color: var(--primary) !important;
+    font-weight: 600;
+}
+
+/* Dividers */
+hr {
+    border-color: var(--border);
+    margin: 1.5rem 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .block-container {
+        padding: 1rem 0.8rem 2rem;
+    }
+
+    h1 {
+        font-size: 1.8rem !important;
+    }
+
+    div[data-testid="stMetric"] {
+        padding: 12px;
+    }
+}
